@@ -1,1 +1,1 @@
-Welcome to the FreeWeb-Project wiki!
+Welcome to the AllWeb Corporation wiki!
