@@ -1,4 +1,5 @@
 *THESE ARE ROUGH NOTES, NOT THE FINAL POLICY
+
 Values (help us move forward):
 - Customer Obsession / Put user first / Members first
 - Insist on the Highest Standards / Make great products / Nothing less than excellence / Be uncompromising about people / Demand excellence
