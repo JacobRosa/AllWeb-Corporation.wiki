@@ -12,6 +12,10 @@ Values (help us move forward):
 - Be open / Honest
 - “Do the right thing; don’t be evil” (Google)
 
-Motivation:
+Motivation (what we love/fear:
 - Love and celebrate success, but do not assume it’s guaranteed
 - Do not fear failure, but use it as motivation to constantly improve
+- Fear complacency?? Maybe??? idk
+
+Summary (6 words or less):
+
