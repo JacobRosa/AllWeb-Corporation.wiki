@@ -11,7 +11,7 @@ Our customer base objective has the following key results: establish a customer 
 
 **Major goal #3:** Expand the company.  We need to get our software on more servers in more locations, increase our brand awareness, and expand our customer base.
 
-Our server objective has the following  key results: increase the number of servers by 400%, increase the number of server locations by 200%, and have our software on servers in at least two other countries.
+Our server objective has the following  key results: increase the number of servers by 400%, increase the number of server locations by 200%, and establish servers in at least 15 other countries.
 
 Our increasing brand objective has the following key results: increase website traffic by 400%, increase our advertising presence on the web by 300%, and increase social media presence by 200%.
 
