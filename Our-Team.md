@@ -1,6 +1,6 @@
-Jacqueline Valles
-Jacob Rosa
-Scott Tanaka
+Jacqueline Valles, 
+Jacob Rosa, 
+Scott Tanaka, 
 Matthew Challenger
 
 
