@@ -1,0 +1,1 @@
+External opportunities that exist that can contribute to the success of our company are the many organizations that share a common belief about internet freedom and are against censorship. There are various different organizations around the world who share our mission and would contribute to our business to help us ensure the success of our mission.
