@@ -6,7 +6,11 @@ Motivation:
 
 Summary:
 -Quality
+
 -Trust
+
 -Honesty/Openness
+
 -Inclusion
+
 -Service
