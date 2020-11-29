@@ -5,4 +5,4 @@
 3. Accessible Internet 
 * With internet being one of our resources in this year accessible internet is and sh
 4. Improved Educational Resources
-* We want to be able to offer students the adequate resources to be able to succeed in school. Having scholar resources from being affordable to even possibly being free. Information of those resources 
+* We want to be able to offer students the adequate resources to be able to succeed in school. Having scholar resources from being affordable to even possibly being free. Information from those resources 
