@@ -5,13 +5,8 @@ Motivation:
 	While we love and celebrate success, we must remember not to assume it will always be guaranteed. We must not become complacent in our work. On the other hand, we do not fear failure, but use it as motivation to constantly improve. Without these constant improvements, we cannot provide our users with a product of the highest possible quality.
 
 Summary:
-
--Quality
-
--Trust
-
--Honesty/Openness
-
--Inclusion
-
--Service
+* Quality
+* Trust
+* Honesty/Openness
+* Diversity
+* Service
