@@ -4,7 +4,7 @@ He is the CEO of U.S. Agency for Global Media, whose mission is to inform, engag
 
 **Ajit Pai**  
 
-He is the chairman of the FCC.  He believe in a free and open internet.  The 'Restoring Internet Freedom Act', which recently took effect provides a framework for protecting an open Internet while paving the way for better, faster and cheaper Internet access for consumers.  Mr. Pai's knowledge and experience in promoting free and open internet in the US would be valuable to our company, as we aim to provide a means for people around the world to have unrestricted access to information on the internet while enjoying both privacy and security.  
+He is the chairman of the FCC.  He believe in a free and open internet.  The 'Restoring Internet Freedom Order', which recently took effect provides a framework for protecting an open Internet while paving the way for better, faster and cheaper Internet access for consumers.  Mr. Pai's knowledge and experience in promoting free and open internet in the US would be valuable to our company, as we aim to provide a means for people around the world to have unrestricted access to information on the internet while enjoying both privacy and security.  
 
 **Tim Cook **  
 
