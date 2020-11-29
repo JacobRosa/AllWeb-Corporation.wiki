@@ -4,5 +4,5 @@ He is the CEO of U.S. Agency for Global Media, whose mission is to inform, engag
 
 **Tim Cook **  
 
-???
+Tim Cook the CEO of Apple Inc. born November 1,1960 in Mobile, Alabama is an American business executive, philanthropist and engineer. He became the CEO in August 24, 2011 before the death of the cofounder Steve Jobs. I chose them as a board member because as well all know Apple is one of the biggest companies that has a huge company revenue. Not only that but he has also found ways to be able to not filter the information of users of Apple products. 
 
