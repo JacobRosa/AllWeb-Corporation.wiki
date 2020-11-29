@@ -12,7 +12,7 @@ Jacqueline was a Computer Science major but changed her major to Dentistry. Curr
 
 Scott is a computer science major at California State University East Bay.  He has been studying programming for over a decade.  He is a free speech advocate and is dedicated to helping ensure privacy, security, and unrestricted access to information on the internet for all who want it.
 
-**Matthew Challenger**.  
+**Matthew Challenger**  
 
 ![](https://avatars2.githubusercontent.com/u/72523082?s=400&u=9335ffdaaa69cdd651cf17bdc6c26eff41566238&v=4)
 
