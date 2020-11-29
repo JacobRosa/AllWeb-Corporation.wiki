@@ -7,6 +7,8 @@ Jacqueline was a Computer Science major but changed her major to Dentistry. Curr
 
 <img src="https://lh3.googleusercontent.com/RwS4mh2jN2y8lgd5Hutr1wbYC1kphjz1dcTLhh5Rz0Js3-JrVhADGl7LDFPA9NK5Opt9h08Z5sO9uUZXPYqenypg5pXZ_d-CnHWbF-En2NfCb6Exa274DyrBQiLWfnDPn4JprtayOMhecqLGMoFz3TNHrtkby4DWrl78QZluLpS357yXPeWTVuSMdkvl7oqwUDIyOh-JDMSrZLqYdQ0woVO1mR-TmLV0dYdxMIeCMaDjtVeP38FglyoPddlm6hXGA8HvYKx-WKTkfKitVX2TCmffsx_t5h_JqOQt-T0nSlamAXb80SXLOerEv3-BU_UOMo4hmuM8M7NWpnDnSZTx54D9l8gmk47TrtQly8Xm3Ybdqo3Zb58JO5idBb4JEI3eaS9bH5rfICrSoj8kDRdZreLeQ8ouasvOw0H-il9_DqabSrTtJDA27Qp_6K8RSpoOjikF0NTh4kj-ZntNjEZ8O1So4bBhHKjw4SQBsBvoBlZVB-DVBCzcdG02aJLwyktPSuXCDooUisWMdNf1RsCrvb2FB05oCynjwTJZWaO3arLCMZbLK_HaIhtAJ6iC1XR7ils9cAGXHsi8OUNsY0lwP1oMQQgzfYqw3bJ5S3NeC_tK5V2hgzwrQgMcoW1oJVsHlLwXw50AgsUvordF287RICGUc7PEBIhiTvIi7NJDzqAmcddLE4baS6GM=w1125-h1189-no?authuser=0" width="250" height="250">
 
+Jacob is currently a computer science major at California State University East Bay. He has been programming for many years in various different languages. He also has experience in website development and SQL databases. 
+
 **Scott Tanaka**.  
 
 ![](https://avatars2.githubusercontent.com/u/72244489?s=460&u=24869956b9f5182861fa2795ab1531d1cc86b3db&v=4)
