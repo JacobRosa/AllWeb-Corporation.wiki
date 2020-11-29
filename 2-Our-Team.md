@@ -1,5 +1,5 @@
 **Jacqueline Valles**   
-![](https://drive.google.com/file/d/1t5_OlC54BcHexrCCM1EyF8CNTgZMAwV-/view)
+![[Image]](https://drive.google.com/file/d/1t5_OlC54BcHexrCCM1EyF8CNTgZMAwV-/view?usp=sharing)
 
 **Jacob Rosa**   
 
