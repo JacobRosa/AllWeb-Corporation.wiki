@@ -1,21 +1,12 @@
-*THESE ARE ROUGH NOTES, NOT THE FINAL POLICY
+Core Values:
+	We strive to deliver the highest quality product possible in order to earn and maintain the trust of our users, whom we put first above all else. To do this we must work together openly and honestly, understanding the needs of our users. Those within our company are vital to that goal; without them, creating a safe and trustworthy environment would not be possible. Therefore, diversity and inclusion in our workplace must be encouraged and nurtured, allowing many backgrounds and viewpoints to contribute to how we serve our customers.
 
-Values (help us move forward):
-- Customer Obsession / Put user first / Members first
-- Insist on the Highest Standards / Make great products / Nothing less than excellence / Be uncompromising about people / Demand excellence
-- Frugality
-- Earn Trust
-- Have Backbone
-- Deliver Results / Work where you can make a significant contribution / Focus on impact / Innovation / Care about and support communities
-- Keep it simple
-- Diversity (as a means to create new ideas) / Inclusion
-- Be open / Honest
-- “Do the right thing; don’t be evil” (Google)
+Motivation:
+	While we love and celebrate success, we must remember not to assume it will always be guaranteed. We must not become complacent in our work. On the other hand, we do not fear failure, but use it as motivation to constantly improve. Without these constant improvements, we cannot provide our users with a product of the highest possible quality.
 
-Motivation (what we love/fear:
-- Love and celebrate success, but do not assume it’s guaranteed
-- Do not fear failure, but use it as motivation to constantly improve
-- Fear complacency?? Maybe??? idk
-
-Summary (6 words or less):
-
+Summary:
+-Quality
+-Trust
+-Honesty/Openness
+-Inclusion
+-Service
