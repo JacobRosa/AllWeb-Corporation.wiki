@@ -1,5 +1,7 @@
 **Jacqueline Valles**   
-![[Image]](https://drive.google.com/file/d/1t5_OlC54BcHexrCCM1EyF8CNTgZMAwV-/view?usp=sharing)
+![image](https://lh3.googleusercontent.com/aTtXK-eso7D9XyttlUyPDbgEExyQnbVM2O42fsK43ou-E73YEuRrYHXFK-d5kxDqdNNavLziRrR8NTOh2RhZDRe-vRw1JFyCmhjXa1-DvnalHg9QdgBbFcMpc0rgyl41X81SQb5yeYhNfiwxMKxvDLNsbhGSzcCTlpkboXisYVpac26gzM-XB7LNYG1CeWhgCrffyiutEnHlFqR_hnlLNdrPB2xFwEbSW_OXVKzC44zqBVLvmEY5yoQ1yXlC-JvK2ts0-SJU1Qsd_6ADjjc39rcA7T5QmNXQlZaxmCvlMnwFIoJxRghzKDVynI2bFfTVd7zVkAyj_rsTMwkxBN3yACSKGjzJe-yrHccad2v4VQ_nlITowWNwSt8Z9y5eg5_6k6C9JOXjZVF0ekH3ulLG5Ko6i-N4GjUZb3JwzfSPuhNROJ8z-RbY66tVpeeze2t36z5AwCjqFnwEu6ZTSvPafcNhYwl3H_BL3OJ8vOmtWJY9De6PEvunGeIkmkqushCp1NzyMRRAbt-78cYuzxfSu1o2D61ufwGJuFxIFgb7ETHDlvyOkzOu5QFKVlg7Hb180nygYUYl0Utn3pOg_FMhv8kb0ztM-T7hwTflckmoDQL9DWbYHLTUNwatnni_mla0jLoIHCbQcaQts6CFcvah3jdX-IswYWucWDOF6jLDkUUi7YBD4Xbtr-xn9Bs=w954-h715-no?authuser=0)
+
+Jacqueline was a Computer Science major but changed her major to Dentistry. Currently attending California State University East Bay. She has been there for 2 years. She is dedicated into helping people browse freely on the internet and prevent information from being filtered out to third party sites. 
 
 **Jacob Rosa**   
 
