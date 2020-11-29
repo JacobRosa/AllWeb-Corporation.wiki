@@ -16,5 +16,4 @@ Scott is a computer science major at California State University East Bay.  He h
 
 ![](https://avatars2.githubusercontent.com/u/72523082?s=400&u=9335ffdaaa69cdd651cf17bdc6c26eff41566238&v=4)
 
-
-
+Matthew is currently a student at California State University East Bay, majoring in computer science. He has studied computer science for the past three years. He shares the company's goal to provide free, unfiltered internet access to those around the world who would not otherwise have access to it.
